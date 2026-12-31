@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-30T21:37:33.416816+00:00",
+    "generated_at": "2026-12-31T01:54:16.522675+00:00",
     "total_alerts": 197835,
     "total_cities": 1644,
     "archive_before_refresh": 197835,
@@ -1660,5 +1660,5 @@
   ],
   "alerts": [],
   "recent_only": true,
-  "cutoff": "2026-12-23"
+  "cutoff": "2026-12-24"
 }
