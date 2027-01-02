@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T17:07:41.345217+00:00",
-  "total_alerts": 206919,
+  "generated_at": "2027-01-02T21:34:24.292305+00:00",
+  "total_alerts": 207290,
   "total_cities": 1644,
-  "archive_before_refresh": 205393,
-  "new_alerts_added": 1526,
-  "csv_sync_rows": 196673,
+  "archive_before_refresh": 206919,
+  "new_alerts_added": 371,
+  "csv_sync_rows": 197043,
   "csv_sync_error": null,
-  "oref_alerts": 9016,
+  "oref_alerts": 9383,
   "oref_status": "ok",
   "oref_error": null,
   "archive_owner": "this_repository"
